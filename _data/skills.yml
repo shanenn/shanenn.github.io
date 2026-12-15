@@ -1,8 +1,8 @@
 - category: Programming
-  content: [Python, Matlab, Javascript, SQL]
+  content: [Python, Matlab, Javascript, SQL, dbt]
 
 - category: Design/Visualization
-  content: [HTML, Tableau, Excel, VBA]
+  content: [HTML, Tableau/Looker, Excel, VBA]
 
 - category: Version Control
   content: [Git]

@@ -1,8 +1,22 @@
-- occupation: Researcher
-  company: DEVCOM Army Research Laboratory
-  start: September 1, 2022
+- occupation: Senior Data Analyst
+  company: Dr. Squatch Inc.
+  start: April 2024
   end:
   current: True
+  city: Marina del Rey, CA
+  responsibilities: [Transform raw data into data models for a range of use cases through dbt,
+    Analyzed data for routine reports, actionable insight, and metric projections across various functions,
+    Integrated AI into various team workflows and supported responsible infrastructure to maintain data/information integrity,
+    Automated material responsibility reporting to reduce a weeks long project to under an hour,
+    Reduced stakeholder workload through granular inventory reconciliations to cut down team EOM process by days,
+    Operated as primary data analyst for over six ops teams: Fulfillment, Inventory, CX, Quality, Amazon/online retail, and sub-brand (Jukebox) teams,
+    Collaborated with stakeholders across various projects including scoping out new projects and assisting/integrating with ongoing projects]
+
+- occupation: Researcher
+  company: DEVCOM Army Research Laboratory
+  start: September, 2022
+  end: April, 2024
+  current: False
   city: Irvine, CA
   responsibilities: [Balanced work and deadlines of several research projects at once, 
   Researched and brainstormed experimental approaches to larger research goals/missions with various affiliated universities, 
