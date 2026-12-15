@@ -5,7 +5,7 @@
   current: True
   city: Marina del Rey, CA
   responsibilities: [Transform raw data into data models for a range of use cases through dbt,
-    Analyzed data for routine reports, actionable insight, and metric projections across various functions,
+    "Analyzed data for routine reports, actionable insight, and metric projections across various functions",
     Integrated AI into various team workflows and supported responsible infrastructure to maintain data/information integrity,
     Automated material responsibility reporting to reduce a weeks long project to under an hour,
     Reduced stakeholder workload through granular inventory reconciliations to cut down team EOM process by days,
